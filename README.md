@@ -11,7 +11,7 @@ The project predicts whether a district/student group may need attendance suppor
 `main.py` runs the machine learning lifecycle:
 
 1. Loads the school attendance dataset.
-2. Cleans missing and inconsistent values.
+2. Cleans missng and inconsistent values.
 3. Creates the target column `attendance_support_risk`.
 4. Normalizes numeric fields.
 5. Uses KMeans clustering to categorize attendance patterns.
